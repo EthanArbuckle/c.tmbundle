@@ -1,0 +1,14 @@
+{
+  "name": "c-tmbundle-regression-tests",
+  "private": true,
+  "scripts": {
+    "test": "node --test attributes.test.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "vscode-oniguruma": "2.0.1",
+    "vscode-textmate": "9.3.2"
+  }
+}
